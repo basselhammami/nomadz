@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomadz — A remote creative team</title>
+  <meta name="description" content="Nomadz is a small, fully remote team that designs and builds brands, websites and products.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="header" data-header>
+    <a class="pill brand" href="#top" aria-label="Nomadz home">
+      <img src="assets/logo.svg" alt="" width="28" height="28">
+      <span>NOMADZ</span>
+    </a>
+    <div class="pill controls">
+      <a class="icon-btn icon-btn--accent" href="#contact" aria-label="Contact">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+        <span class="menu-btn__lines" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu overlay -->
+  <div class="menu" id="menu" hidden data-menu>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about" data-menu-link><span>01</span>About</a></li>
+        <li><a href="#work" data-menu-link><span>02</span>Work</a></li>
+        <li><a href="#team" data-menu-link><span>03</span>Team</a></li>
+        <li><a href="#contact" data-menu-link><span>04</span>Contact</a></li>
+      </ul>
+    </nav>
+    <p class="status"><span class="dot"></span>Taking on new projects</p>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero__shape" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="meta">
+          <span class="status"><span class="dot"></span>Taking on new projects</span>
+          <span>Remote, worldwide</span>
+          <span data-clock>--:-- UTC</span>
+        </p>
+        <h1 class="hero__title">
+          Great work travels.
+          <span class="muted">We're a remote team that designs and builds brands, sites and products.</span>
+        </h1>
+        <div class="actions">
+          <a class="btn btn--accent" href="#contact">
+            <span class="btn__text">Start a project<small>Free intro call · No strings</small></span>
+            <span class="btn__icon" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn--ghost" href="#work">
+            <span class="btn__text">See our work</span>
+            <span class="btn__icon" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="container">
+        <p class="wordmark" aria-hidden="true">NOMADZ</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about dark" id="about">
+      <div class="container">
+        <p class="narrative reveal">
+          Five people, four time zones, one studio.
+          We plan with you, design with care and ship work that holds up.
+          <span class="accent">While you sleep, someone on the team is moving your project forward,</span>
+          so launches come <span class="muted">sooner than you'd think.</span>
+        </p>
+
+        <div class="cards" id="team">
+          <article class="card card--wide reveal">
+            <div class="avatars" aria-hidden="true">
+              <span style="--h:4">LK</span><span style="--h:1">SA</span><span style="--h:3">JM</span><span style="--h:2">RT</span><span style="--h:0">EV</span>
+            </div>
+            <div>
+              <h3>A small team.<span>Senior people, no hand-offs.</span></h3>
+              <p>Strategy, design and engineering sit in the same chat. The people you meet on the first call are the people who build your project.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <span class="num">01</span>
+            <h3>Brand.<span>Clear before clever.</span></h3>
+            <p>Names, logos and visual systems that are easy to recognise and easy to use.</p>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg>
+          </article>
+          <article class="card reveal">
+            <span class="num">02</span>
+            <h3>Web.<span>Fast on every screen.</span></h3>
+            <p>Marketing sites and web apps built to load quickly and stay easy to update.</p>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </article>
+          <article class="card reveal">
+            <span class="num">03</span>
+            <h3>Product.<span>Tested with real people.</span></h3>
+            <p>Flows and interfaces shaped by research, then refined until they feel obvious.</p>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v6c0 4 3.5 7 8 8 4.5-1 8-4 8-8V7z"/><path d="m9 12 2 2 4-4"/></svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="work" id="work">
+      <div class="container">
+        <div class="section-head">
+          <span class="label"><span class="dot dot--accent"></span>Selected work</span>
+          <h2 class="display">Made on the move.<span class="accent">Built to last.</span></h2>
+          <p class="lead">A few recent projects for clients across three continents.</p>
+        </div>
+
+        <ul class="work__grid">
+          <li class="project reveal">
+            <a href="#contact">
+              <div class="project__media project__media--1"><span>Harbor &amp; Co.</span></div>
+              <div class="project__meta"><strong>Harbor &amp; Co.</strong><span>Brand &amp; website · 2026</span></div>
+            </a>
+          </li>
+          <li class="project reveal">
+            <a href="#contact">
+              <div class="project__media project__media--2"><span>Fieldnote</span></div>
+              <div class="project__meta"><strong>Fieldnote</strong><span>Product design · 2026</span></div>
+            </a>
+          </li>
+          <li class="project reveal">
+            <a href="#contact">
+              <div class="project__media project__media--3"><span>Saltline</span></div>
+              <div class="project__meta"><strong>Saltline</strong><span>E-commerce · 2025</span></div>
+            </a>
+          </li>
+          <li class="project project--next reveal">
+            <a href="#contact">
+              <div class="project__media project__media--empty">
+                <span class="plus" aria-hidden="true">+</span>
+                <p>Your project.<span>Could be next.</span></p>
+              </div>
+              <div class="project__meta"><strong>Start a project</strong><span>Free intro call</span></div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container contact__inner">
+        <div>
+          <span class="label"><span class="dot dot--accent"></span>Contact</span>
+          <h2 class="display">Got an idea?<span class="muted">Let's talk.</span></h2>
+          <p class="lead">Tell us a little about your project. Someone on the team replies within one working day, wherever we happen to be.</p>
+          <ul class="facts">
+            <li><span class="dot"></span>Taking on new projects</li>
+            <li>Reply within one working day</li>
+            <li>Remote, worldwide</li>
+          </ul>
+        </div>
+
+        <form class="form" data-form novalidate>
+          <div class="row">
+            <label>Name<input name="name" type="text" placeholder="Your name" required autocomplete="name"></label>
+            <label>Email<input name="email" type="email" placeholder="you@company.com" required autocomplete="email"></label>
+          </div>
+          <label>Message<textarea name="message" rows="4" placeholder="Tell us a bit about your project…" required></textarea></label>
+          <fieldset>
+            <legend>What do you need? <small>(pick any)</small></legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="service" value="Brand"><span>Brand</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="Website"><span>Website</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="Product"><span>Product</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="Not sure yet"><span>Not sure yet</span></label>
+            </div>
+          </fieldset>
+          <button class="btn btn--accent" type="submit">
+            <span class="btn__text" data-form-label>Send message</span>
+            <span class="btn__icon" aria-hidden="true">→</span>
+          </button>
+          <p class="form__note" data-form-note role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <a class="pill brand brand--light" href="#top"><img src="assets/logo.svg" alt="" width="28" height="28"><span>NOMADZ</span></a>
+          <p>A small remote team designing and building brands, sites and products.</p>
+          <p class="status"><span class="dot"></span>Taking on new projects</p>
+        </div>
+        <nav aria-label="Explore">
+          <h2>Explore</h2>
+          <a href="#about">About</a><a href="#work">Work</a><a href="#team">Team</a><a href="#contact">Contact</a>
+        </nav>
+        <nav aria-label="Elsewhere">
+          <h2>Elsewhere</h2>
+          <a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Dribbble</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Nomadz. All rights reserved.</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+    <p class="footer__mark" aria-hidden="true">NOMADZ</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
