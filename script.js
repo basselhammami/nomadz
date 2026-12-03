@@ -1,3 +1,6 @@
+const AR = document.documentElement.lang === 'ar';
+const t = (en, ar) => (AR ? ar : en);
+
 // Menu overlay
 const toggle = document.querySelector('[data-menu-toggle]');
 const menu = document.querySelector('[data-menu]');
@@ -20,8 +23,8 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(fa
 // Live UTC clock in the hero
 const clock = document.querySelector('[data-clock]');
 function tick() {
-  const t = new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'UTC' });
-  clock.textContent = `${t} UTC, somewhere`;
+  const time = new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'UTC' });
+  clock.textContent = t(`${time} UTC, somewhere`, `الساعة ${time} بتوقيت UTC، في مكان ما`);
 }
 tick();
 setInterval(tick, 30_000);
@@ -57,12 +60,13 @@ form.addEventListener('submit', (e) => {
     if (!valid) ok = false;
   });
   if (!ok) {
-    note.textContent = 'Please fill in your name, a valid email and a short message.';
+    note.textContent = t('Please fill in your name, a valid email and a short message.', 'يرجى كتابة اسمك وبريد إلكتروني صحيح ورسالة قصيرة.');
     return;
   }
   const data = new FormData(form);
-  const services = data.getAll('service').join(', ') || 'Not specified';
-  const body = `${data.get('message')}\n\nServices: ${services}\n\n— ${data.get('name')} (${data.get('email')})`;
-  window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('New project — ' + data.get('name'))}&body=${encodeURIComponent(body)}`;
-  note.textContent = 'Opening your email app…';
+  const services = data.getAll('service').join(t(', ', '، ')) || t('Not specified', 'غير محدد');
+  const body = `${data.get('message')}\n\n${t('Services', 'الخدمات')}: ${services}\n\n— ${data.get('name')} (${data.get('email')})`;
+  const subject = t('New project — ', 'مشروع جديد — ') + data.get('name');
+  window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  note.textContent = t('Opening your email app…', 'جارٍ فتح تطبيق البريد…');
 });
