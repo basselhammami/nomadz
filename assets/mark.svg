@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 24 66 52">
-  <g fill="#000">
-    <rect x="24" y="28" width="12" height="44" rx="2"/>
-    <rect x="52" y="28" width="12" height="44" rx="2"/>
-    <polygon points="24,28 36,28 64,72 52,72"/>
-    <circle cx="76" cy="66" r="6"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="22 24 56 52">
+  <rect x="24" y="26" width="16" height="48" rx="6" fill="#000" fill-opacity=".45"/>
+  <rect x="60" y="26" width="16" height="48" rx="6" fill="#000" fill-opacity=".45"/>
+  <path d="M26.4 36.6a7.5 7.5 0 0 1 11.2-10L73.6 63.4a7.5 7.5 0 0 1-11.2 10z" fill="#000"/>
 </svg>
